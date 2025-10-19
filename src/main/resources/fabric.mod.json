@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "blockgame-helper",
+	"version": "${version}",
+	"name": "BlockGame Helper",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Noktu"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/blockgame-helper/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"noktu.blockgamehelper.BlockGameHelper"
+		],
+        "client": [
+          "noktu.blockgamehelper.BlockGameHelperClient"
+        ],
+		"fabric-datagen": [
+			"noktu.blockgamehelper.BlockGameHelperDataGenerator"
+		]
+	},
+	"mixins": [
+		"blockgame-helper.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
